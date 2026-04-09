@@ -47,7 +47,9 @@ Google requires us to disclose how your data is retained and how you can request
 Since we do not store your data on our servers, there is no data in our possession to delete. You have full control over the data associated with the App:
 *   **Deleting Local Data:** You can delete all locally stored records by clearing the App's cache/data in your device's **System Settings** or by uninstalling the App.
 *   **Managing Advertising ID:** You can reset or delete your Advertising ID at any time via **Settings > Google > Ads** on your Android device.
-*   **Deletion Requests:** If you have questions or believe we have inadvertently collected data, you may contact us at **[INSERT YOUR EMAIL HERE]**. We will process any verified deletion requests within 30 days.
+<!--
+ *   **Deletion Requests:** If you have questions or believe we have inadvertently collected data, you may contact us at **[INSERT YOUR EMAIL HERE]**. We will process any verified deletion requests within 30 days. 
+ -->
 
 ## Links to Other Sites
 
